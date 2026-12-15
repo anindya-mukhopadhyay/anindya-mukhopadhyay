@@ -6,11 +6,7 @@
 </p>
 -->
 
-<p align="center">
 
-[https://github.com/anindya-mukhopadhyay/anindya-mukhopadhyay/blob/main/savefromins.com%20Mili%20ki%20nai%20ye%20videoo%F0%9F%98%8B__.__.__.__%23lypsync%20%23acting%20%23fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp%200%20720P.mp4](https://github.com/user-attachments/assets/f6da3a51-9472-4cd7-aefc-1d08767153c6)
-
-</p>
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Bebas+Neue&size=35&duration=4000&pause=1000&color=30F700&background=0029FF00&width=435&lines=Anindya+Mukhopadhyay;IOS+%2C+3D+%2CWeb%2C+Blockchain;12x+Hackathon+Winner+;14x+Hackathon+Finalist)](https://git.io/typing-svg)
 
